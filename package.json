@@ -1,0 +1,20 @@
+{
+  "name": "rotacion",
+  "version": "1.0.0",
+  "description": "Panel web de rotación de inventario y promociones",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@e965/xlsx": "0.20.3",
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@phosphor-icons/core": "^2.1.1",
+    "esbuild": "^0.28.2",
+    "papaparse": "^5.7.2"
+  },
+  "private": true
+}
